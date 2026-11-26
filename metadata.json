@@ -1,0 +1,6 @@
+{
+  "name": "SuuqBaba - B2B Wholesale & Auction Marketplace",
+  "description": "Nidaamka Ganacsiga Jumlada & Xaraashka Tooska ah ee Soomaaliya iyo Caalamka - B2B Wholesale, Bulk Tier Pricing, Live Auctions, and Trade Assurance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
